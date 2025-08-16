@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0e0e1a;
+  color: #fff;
+  line-height: 1.6;
+}
+header {
+  background: #0e0e1a;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+
+.logo {
+  font-size: 24px;
+  color: #ffc107;
+  font-weight: bold;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #ddd;
+  text-decoration: none;
+}
+nav ul li .phone {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: url('./51ce3c36-f542-4c23-ba4a-6734a0a18927.jpeg') no-repeat center;
+  background-size: cover;
+}
+.hero h1 span {
+  color: #ffc107;
+}
+.hero p {
+  margin-top: 15px;
+  color: #ccc;
+}
+.social-icons a {
+  margin: 0 5px;
+}
+
+.about {
+  padding: 80px 20px;
+}
+.about h2 {
+  text-align: center;
+  color: #ffc107;
+  margin-bottom: 40px;
+}
+.about-content {
+  display: flex;
+  max-width: 1000px;
+  margin: auto;
+  gap: 30px;
+}
+.about-content img {
+  width: 250px;
+  border-radius: 10px;
+}
+.about-content .info {
+  flex: 1;
+}
+.about-content .btn {
+  background: #ffc107;
+  padding: 10px 20px;
+  color: #000;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.services {
+  padding: 80px 20px;
+  background-color: #151525;
+}
+.services h2 {
+  text-align: center;
+  color: #ffc107;
+  margin-bottom: 40px;
+}
+.service-boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.service-boxes .box {
+  background: #1e1e2f;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.skills {
+  padding: 80px 20px;
+}
+.skills h2 {
+  text-align: center;
+  color: #ffc107;
+  margin-bottom: 40px;
+}
+.skill {
+  max-width: 600px;
+  margin: 10px auto;
+}
+.skill p {
+  margin-bottom: 5px;
+}
+.bar {
+  background: #333;
+  height: 8px;
+  border-radius: 4px;
+}
+.bar div {
+  background: #ffc107;
+  height: 100%;
+  border-radius: 4px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0e0e1a;
+  color: #aaa;
+}
